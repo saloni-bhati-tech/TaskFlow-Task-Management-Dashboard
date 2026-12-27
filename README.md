@@ -1,16 +1,40 @@
-# React + Vite
+# TaskFlow – Task Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive task management dashboard built using React and JavaScript.
 
-Currently, two official plugins are available:
+## Features
+- Create, edit, and delete tasks.
+- Organize tasks into Pending, In Progress, and Completed.
+- Search tasks by title.
+- Filter tasks by priority.
+- View task statistics and completion progress.
+- Save tasks in browser localStorage.
+- Responsive interface for desktop and mobile.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+- Browser localStorage
 
-## React Compiler
+## Run Locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+git clone https://github.com/saloni-bhati-tech/TaskFlow-Task-Management-Dashboard.git
+cd TaskFlow-Task-Management-Dashboard
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Production Build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build
+```
+
+## Data Storage
+Tasks are stored in browser localStorage, so they remain available after refreshing the page in the same browser. The project currently does not use a backend database or authentication.
+
+Built as a frontend portfolio project.
